@@ -1,4 +1,3 @@
-# Good to know
 Previous issues and how they were solved
 
 ### Triggers never fired
